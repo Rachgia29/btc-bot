@@ -64,7 +64,7 @@ def gd(p):
         cl = [float(x[4]) for x in rows]
         return ema(cl, 200)[-1]
     except: return None
-        def check(n, p, g, s, de):
+def check(n, p, g, s, de):
     cl, hi, lo = gc(p, g)
     if cl is None or len(cl) < 210:
         print(n, "loi gia"); return
