@@ -98,10 +98,6 @@ def check(n, p, g, s, de):
         need, t1, t2, t3 = 5, 1, 1.5, 2
     ls = sum([rv < 45, price > e200, price > e50, fund < 0.0002, price > d200, ax > 20])
     ss = sum([rv > 55, price < e200, price < e50, fund > -0.0002, price < d200, ax > 20])
-    if rv < 30: ss = 0
-    if rv > 70: ls = 0
-    if price > d200 and ax > 25: ss = 0
-    if price < d200 and ax > 25: ls = 0
     print(f"{n} {price:.0f} RSI:{rv:.1f} ADX:{ax:.1f} ATR:{atrp:.2f}% L:{ls}/6 S:{ss}/6")
     risk = atr*1.2
     rp = risk/price
